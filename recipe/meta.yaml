@@ -3,7 +3,7 @@
 
 package:
   name: r-validata
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 200a3b81cc094f1bcffab7e9a12d8395b73430fe1878f7c1205273449ea862a1
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
